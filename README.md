@@ -7,6 +7,10 @@ A macOS menu bar app that drops a terminal down from the notch. Click the notch 
 - macOS 14 or later
 - Xcode command line tools (`xcode-select --install`)
 
+## Install
+
+Download the latest `.dmg` from [GitHub Releases](https://github.com/idkgng676767/Notchify/releases), open it, and drag `Notchify.app` to Applications. This build is ad-hoc signed and not notarized, so macOS may require you to right-click the app, choose **Open**, and confirm the prompt on first launch.
+
 ## Build
 
 ```bash
